@@ -6,7 +6,7 @@ public class ReflectionClass {
 
     public static void main(String[] args) throws Exception {
 
-        System.out.println("Creating Class Objects ===");
+        System.out.println("===Creating Class Objects ===");
 
         Class<?> class1 = Class.forName("lib.Book");
 
@@ -18,7 +18,7 @@ public class ReflectionClass {
         System.out.println(class2.getName());
         System.out.println(class3.getName());
 
-        System.out.println("\nMethods ===");
+        System.out.println("\n===Methods ===");
 
         for (Method method : class1.getDeclaredMethods()) {
 
@@ -29,7 +29,7 @@ public class ReflectionClass {
             System.out.println("-------------------");
         }
 
-        System.out.println("\nAccess Private Field ===");
+        System.out.println("\n===Access Private Field ===");
 
         Class<?> bookSuperClass = class1.getSuperclass();
         Field field = bookSuperClass.getDeclaredField("onLoan");
